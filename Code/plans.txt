@@ -1,0 +1,8 @@
+Index : 0
+---- Personal Plan ----
+Model Name     : kritika
+Price          : NPR 2763.0 per 1 Lakh tokens
+Parameters     : 12 billion
+Context Window : 2387 tokens
+Prompts Left   : 30
+----------------------------
